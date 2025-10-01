@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   font-family: "Poppins" ,sans-serif;
+}
+ body{
+    height: 100vh;
+    color: #fff;
+    background:#121321;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+body::before{
+    background:linear-gradient(90deg ,#645ce0 ,#f3f5f5);
+    height: 240px;
+    width: 240px;
+    content: "";
+    border-radius: 50%;
+    position: absolute;
+    transform: translate(-150px , -100px);
+    z-index: -1;
+
+}
+
+
+
+body::after{
+    background:linear-gradient(90deg ,#a82255 ,#f3f5f5);
+    height: 240px;
+    width: 240px;
+    content: "";
+    border-radius: 50%;
+    position: absolute;
+    transform: translate(150px ,100px);
+    content: "";
+    z-index: -1;
+}
+#container{
+    height: 225px;
+    width: 375px;
+    background-color: rgba(255,255,255,0.1);
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 25px 45px rgba(0,0,0.25);
+    border: 2px solid rgba(255,255,255,0.1);
+    backdrop-filter:blur(30px) ;
+
+}
+
+img{
+    width: 48px
+}
+
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+
+
+}
+#logo-box{
+    display: flex;
+    align-items: center;
+}
+
+#logo-box img{
+  margin-right: 20px;
+}
+h5{
+    font-size: 16px;
+    font-weight: 400;
+    
+}
+
+#card-details{
+    display: flex;
+    margin-top: 40px;
+    align-items: flex-end;
+    justify-content: space-between;
+}
+
+h6{
+    font-size: 16px;
+    font-weight: 400;
+
+}
+#num{
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+#name{
+    margin-top: 20px;
+    font-size:18px ;
+}
+#cursor{
+    z-index: 999;
+    background-color:#2696e8 ;
+    width: 15px;
+    height: 15px;
+    position: fixed;
+    border-radius: 50%;
+    pointer-events: none;
+    box-shadow: 0 0 20px #2696e8,
+                0 0 60px  #2696e8,
+                0 0 100px  #2696e8;
+   animation: colors 5s infinite;
+ 
+
+}
+@keyframes colors {
+    0%{
+        filter: hue-rotate(0deg);
+    }
+    100%{
+        filter: hue-rotate(360deg);
+    }
+}
+#cursor:before{
+    content: '';
+    position: absolute;
+    background-color: #2696e8;
+    width: 40px;
+    height: 40px;
+    opacity: 0.2;
+    transform: translate(-30%, -30%);
+    border-radius: 50%;
+}
+
