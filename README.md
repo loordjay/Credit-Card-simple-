@@ -28,8 +28,12 @@ This project showcases a visually appealing credit card design using HTML, CSS, 
 Simply open `index.html` in your web browser to view the credit card sample.
 
 ##  File Structure
-├── 📁 photo/
-│   └── (Your image assets like logo, chip, etc.)
-├── 📄 index.html      (Main HTML structure)
-├── 📄 style.css       (Styling, layout, and animations)
-└── 📄 script.js       (JavaScript for cursor functionality)
+-photo/ – Folder containing all image assets such as logos, icons, and decorative elements.
+
+-index.html – The entry point of the project, defining the structure and content of the webpage.
+
+-style.css – Contains all the styles, layouts, transitions, and animation effects for a clean, modern look.
+
+-script.js – Includes all JavaScript logic, mainly for handling custom cursor effects or interactive features.
+
+
